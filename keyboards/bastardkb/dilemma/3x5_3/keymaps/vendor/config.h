@@ -22,7 +22,12 @@
 #define SPLIT_LAYER_STATE_ENABLE
 #define SPLIT_LED_STATE_ENABLE
 
-#define ENCODER_RESOLUTION 4
+// Encoder: one event per click (this encoder gives 2 steps per click)
+#undef ENCODER_RESOLUTION
+#define ENCODER_RESOLUTION 2
+
+// Trackpad: disable Cirque circular scroll (edge-ring scrolling)
+#undef POINTING_DEVICE_GESTURES_SCROLL_ENABLE
 
 #ifdef AUTO_MOUSE_DEFAULT_LAYER
 #undef AUTO_MOUSE_DEFAULT_LAYER
